@@ -18,6 +18,13 @@ The partial snapshot is available as a [GitHub Pages research site](https://hide
 
 **NVRAM policy correction:** A previously described forced sandbox fallback has selector `0x100000000` and conditionally writes low status `1`, rather than leaving it zero. This corrects a static branch interpretation; whether a real caller took that branch remains unknown. See [sandbox policy and NVRAM authorization](docs/sandbox-policy.md).
 
+## Contents
+
+- [Read the research](#read-the-research)
+- [What the evidence establishes](#what-the-evidence-establishes)
+- [How to interpret a finding](#how-to-interpret-a-finding)
+- [Reproduce and review](#reproduce-and-review)
+
 ## Read the research
 
 | Start here | What it contains |
